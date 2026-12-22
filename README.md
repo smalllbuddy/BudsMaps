@@ -2,7 +2,7 @@
 
 By [SmalllBuddy](https://github.com/smalllbuddy) for ROUNDS
 
-[Download Bud's Maps on Thunderstore](https://thunderstore.io/c/rounds/p/BudsMaps/BudsMaps/)
+[Download Bud's Maps on Thunderstore](https://thunderstore.io/c/rounds/p/BudsMaps/BudsMaps/) · [Source on GitHub](https://github.com/smalllbuddy/BudsMaps)
 
 Checkout BudsCards for some cool cards too!
 
