@@ -102,8 +102,6 @@ These images come from the ROUNDS level selector. Objects can move or break duri
  
 ## Version history
 
-Dates follow the [Thunderstore upload history](https://thunderstore.io/c/rounds/p/BudsMaps/BudsMaps/versions/) in UTC.
-
 ### 1.1.4 · August 8, 2024
 
 - Removed By A Thread & Collapse
