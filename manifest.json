@@ -1,6 +1,6 @@
 {
   "name": "BudsMaps",
-  "version_number": "1.1.5",
+  "version_number": "1.1.6",
   "website_url": "https://github.com/smalllbuddy/BudsMaps",
   "description": "Currently adds 21 bug-free high quality tested maps with dynamic interactions and design.",
   "dependencies": [

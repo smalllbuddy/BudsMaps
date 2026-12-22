@@ -102,6 +102,14 @@ These images come from the ROUNDS level selector. Objects can move or break duri
  
 ## Version history
 
+### 1.1.6 · December 22, 2026
+
+Added the missing 1.1.5 notes to the README and published the full version history in the Thunderstore Changelog tab. No maps changed.
+
+### 1.1.5 · December 22, 2026
+
+Updated the README with in-game previews of all 21 maps, dated patch notes, and a link to the source on GitHub. No maps changed.
+
 ### 1.1.4 · August 8, 2024
 
 - Removed By A Thread & Collapse
