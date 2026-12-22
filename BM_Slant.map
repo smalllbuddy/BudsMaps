@@ -1,0 +1,3087 @@
+{
+    "$id": 0,
+    "$type": "0|MapsExt.CustomMap, MapsExtended",
+    "id": "5da07771-19d8-464c-8f02-e3f21c524cf7",
+    "name": "BM_Slant",
+    "mapObjects": {
+        "$id": 1,
+        "$type": "1|System.Collections.Generic.List`1[[MapsExt.MapObjects.MapObject, MapsExtended]], mscorlib",
+        "$rlength": 143,
+        "$rcontent": [
+            {
+                "$id": 2,
+                "$type": "2|MapsExt.MapObjects.Ground, MapsExtended",
+                "active": true,
+                "position": {
+                    "$type": "3|UnityEngine.Vector3, UnityEngine.CoreModule",
+                    -27,
+                    -20.125,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    10,
+                    0.25,
+                    2
+                },
+                "rotation": {
+                    "$type": "4|UnityEngine.Quaternion, UnityEngine.CoreModule",
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 3,
+                "$type": "5|MapsExt.MapObjects.Spawn, MapsExtended",
+                "active": true,
+                "id": 0,
+                "teamID": 0,
+                "position": {
+                    "$type": 3,
+                    -27.75,
+                    -16.25,
+                    0
+                }
+            },
+            {
+                "$id": 4,
+                "$type": 2,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -31,
+                    -33.25,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    30.5,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 5,
+                "$type": 2,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -31,
+                    -10,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    12,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 6,
+                "$type": 2,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -24,
+                    -7,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    4,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 7,
+                "$type": 2,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -29,
+                    -7,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    6,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 8,
+                "$type": 2,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -26,
+                    -33,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    8,
+                    30,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 9,
+                "$type": 2,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -25,
+                    -10,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    4,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 10,
+                "$type": 2,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -23,
+                    -12,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    4,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 11,
+                "$type": 2,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -16.41377,
+                    -10.2214813,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    8,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0.1305262,
+                    0.9914449
+                }
+            },
+            {
+                "$id": 12,
+                "$type": 2,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -11.1808987,
+                    -9.466386,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    9.25,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0.1305262,
+                    0.9914449
+                }
+            },
+            {
+                "$id": 13,
+                "$type": 2,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -10.3638649,
+                    -32.8000145,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    29.5,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0.1305262,
+                    0.9914449
+                }
+            },
+            {
+                "$id": 14,
+                "$type": 2,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -4.53131962,
+                    -35.248848,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    34.25,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0.1305262,
+                    0.9914449
+                }
+            },
+            {
+                "$id": 15,
+                "$type": "6|MapsExt.MapObjects.Rope, MapsExtended",
+                "active": true,
+                "startPosition": {
+                    "$type": 3,
+                    -10,
+                    -13.750001,
+                    -3
+                },
+                "endPosition": {
+                    "$type": 3,
+                    -9.685942,
+                    -14.739068,
+                    -3
+                }
+            },
+            {
+                "$id": 16,
+                "$type": 6,
+                "active": true,
+                "startPosition": {
+                    "$type": 3,
+                    -8.685292,
+                    -19.24146,
+                    -3
+                },
+                "endPosition": {
+                    "$type": 3,
+                    -8.814056,
+                    -18.010931,
+                    -3
+                }
+            },
+            {
+                "$id": 17,
+                "$type": 6,
+                "active": true,
+                "startPosition": {
+                    "$type": 3,
+                    -15.1859417,
+                    -14.989069,
+                    -3
+                },
+                "endPosition": {
+                    "$type": 3,
+                    -15.5,
+                    -13.75,
+                    -3
+                }
+            },
+            {
+                "$id": 18,
+                "$type": 6,
+                "active": true,
+                "startPosition": {
+                    "$type": 3,
+                    -13.9999924,
+                    -19.5000076,
+                    -3
+                },
+                "endPosition": {
+                    "$type": 3,
+                    -14.3140593,
+                    -18.2609329,
+                    -3
+                }
+            },
+            {
+                "$id": 19,
+                "$type": 6,
+                "active": true,
+                "startPosition": {
+                    "$type": 3,
+                    -24.25,
+                    -6.25,
+                    -3
+                },
+                "endPosition": {
+                    "$type": 3,
+                    -21.5319042,
+                    -5.70069075,
+                    -3
+                }
+            },
+            {
+                "$id": 20,
+                "$type": 2,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -5.45004559,
+                    -7.671994,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    12.5,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0.1305262,
+                    0.9914449
+                }
+            },
+            {
+                "$id": 21,
+                "$type": 2,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    45.3265724,
+                    -28.6187553,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    89.25,
+                    44.25,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0.1305262,
+                    0.9914449
+                }
+            },
+            {
+                "$id": 22,
+                "$type": 6,
+                "active": true,
+                "startPosition": {
+                    "$type": 3,
+                    -7.75,
+                    -1.999999,
+                    -3
+                },
+                "endPosition": {
+                    "$type": 3,
+                    -8.347506,
+                    -2.06634617,
+                    -3
+                }
+            },
+            {
+                "$id": 23,
+                "$type": 2,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -27,
+                    0.875,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    10,
+                    1.75,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 24,
+                "$type": 2,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -23,
+                    4,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    4.5,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 25,
+                "$type": 2,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -27,
+                    5.25,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    7,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 26,
+                "$type": 2,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -31,
+                    3.5,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    3.5,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 27,
+                "$type": 2,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -21,
+                    1,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 28,
+                "$type": "7|MapsExt.MapObjects.GroundCircle, MapsExtended",
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -20,
+                    1,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 29,
+                "$type": 6,
+                "active": true,
+                "startPosition": {
+                    "$type": 3,
+                    -2.542592,
+                    -0.9264784,
+                    -3
+                },
+                "endPosition": {
+                    "$type": 3,
+                    -3.79259539,
+                    -1.17647362,
+                    -3
+                }
+            },
+            {
+                "$id": 30,
+                "$type": 6,
+                "active": true,
+                "startPosition": {
+                    "$type": 3,
+                    -1.37778115,
+                    -0.5294256,
+                    -3
+                },
+                "endPosition": {
+                    "$type": 3,
+                    -2.54259157,
+                    -0.92647934,
+                    -3
+                }
+            },
+            {
+                "$id": 31,
+                "$type": 6,
+                "active": true,
+                "startPosition": {
+                    "$type": 3,
+                    -0.127778053,
+                    -0.279428482,
+                    -3
+                },
+                "endPosition": {
+                    "$type": 3,
+                    -1.37778068,
+                    -0.5294266,
+                    -3
+                }
+            },
+            {
+                "$id": 32,
+                "$type": 6,
+                "active": true,
+                "startPosition": {
+                    "$type": 3,
+                    1.03703415,
+                    0.117619514,
+                    -3
+                },
+                "endPosition": {
+                    "$type": 3,
+                    -0.127777576,
+                    -0.279429436,
+                    -3
+                }
+            },
+            {
+                "$id": 33,
+                "$type": 6,
+                "active": true,
+                "startPosition": {
+                    "$type": 3,
+                    2.25,
+                    0.25,
+                    -3
+                },
+                "endPosition": {
+                    "$type": 3,
+                    1.03703415,
+                    0.117619514,
+                    -3
+                }
+            },
+            {
+                "$id": 34,
+                "$type": 6,
+                "active": true,
+                "startPosition": {
+                    "$type": 3,
+                    3.451848,
+                    0.7646694,
+                    -3
+                },
+                "endPosition": {
+                    "$type": 3,
+                    2.25000048,
+                    0.249999046,
+                    -3
+                }
+            },
+            {
+                "$id": 35,
+                "$type": 6,
+                "active": true,
+                "startPosition": {
+                    "$type": 3,
+                    4.75,
+                    1,
+                    -3
+                },
+                "endPosition": {
+                    "$type": 3,
+                    3.45184875,
+                    0.764668465,
+                    -3
+                }
+            },
+            {
+                "$id": 36,
+                "$type": 6,
+                "active": true,
+                "startPosition": {
+                    "$type": 3,
+                    4.75,
+                    1,
+                    -3
+                },
+                "endPosition": {
+                    "$type": 3,
+                    7.25,
+                    2.00000024,
+                    -3
+                }
+            },
+            {
+                "$id": 37,
+                "$type": 6,
+                "active": true,
+                "startPosition": {
+                    "$type": 3,
+                    -6.25,
+                    -1.74999952,
+                    -3
+                },
+                "endPosition": {
+                    "$type": 3,
+                    -3.79259539,
+                    -1.17647362,
+                    -3
+                }
+            },
+            {
+                "$id": 38,
+                "$type": 2,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    9.038839,
+                    -3.789707,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    12.5,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0.1305262,
+                    0.9914449
+                }
+            },
+            {
+                "$id": 39,
+                "$type": 6,
+                "active": true,
+                "startPosition": {
+                    "$type": 3,
+                    10,
+                    -4.49999857,
+                    -3
+                },
+                "endPosition": {
+                    "$type": 3,
+                    7.75,
+                    -10.25,
+                    -3
+                }
+            },
+            {
+                "$id": 40,
+                "$type": 6,
+                "active": true,
+                "startPosition": {
+                    "$type": 3,
+                    10,
+                    -4.49999857,
+                    -3
+                },
+                "endPosition": {
+                    "$type": 3,
+                    6.5,
+                    -10.5,
+                    -3
+                }
+            },
+            {
+                "$id": 41,
+                "$type": 6,
+                "active": true,
+                "startPosition": {
+                    "$type": 3,
+                    10,
+                    -4.49999762,
+                    -3
+                },
+                "endPosition": {
+                    "$type": 3,
+                    5.25,
+                    -11,
+                    -3
+                }
+            },
+            {
+                "$id": 42,
+                "$type": 6,
+                "active": true,
+                "startPosition": {
+                    "$type": 3,
+                    10,
+                    -4.49999762,
+                    -3
+                },
+                "endPosition": {
+                    "$type": 3,
+                    4.00000143,
+                    -11.2500029,
+                    -3
+                }
+            },
+            {
+                "$id": 43,
+                "$type": 6,
+                "active": true,
+                "startPosition": {
+                    "$type": 3,
+                    10,
+                    -4.49999762,
+                    -3
+                },
+                "endPosition": {
+                    "$type": 3,
+                    3,
+                    -11.5,
+                    -3
+                }
+            },
+            {
+                "$id": 44,
+                "$type": 6,
+                "active": true,
+                "startPosition": {
+                    "$type": 3,
+                    10,
+                    -4.499997,
+                    -3
+                },
+                "endPosition": {
+                    "$type": 3,
+                    1.75000036,
+                    -12,
+                    -3
+                }
+            },
+            {
+                "$id": 45,
+                "$type": 6,
+                "active": true,
+                "startPosition": {
+                    "$type": 3,
+                    10,
+                    -4.49999762,
+                    -3
+                },
+                "endPosition": {
+                    "$type": 3,
+                    0.5000012,
+                    -12.2500057,
+                    -3
+                }
+            },
+            {
+                "$id": 46,
+                "$type": 6,
+                "active": true,
+                "startPosition": {
+                    "$type": 3,
+                    10,
+                    -4.49999762,
+                    -3
+                },
+                "endPosition": {
+                    "$type": 3,
+                    -0.75,
+                    -12.5,
+                    -3
+                }
+            },
+            {
+                "$id": 47,
+                "$type": 2,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    12.9025459,
+                    -2.75443053,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    12.5,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0.1305262,
+                    0.9914449
+                }
+            },
+            {
+                "$id": 48,
+                "$type": 2,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    18.546711,
+                    4.19312048,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    12.5,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0.1305262,
+                    0.9914449
+                }
+            },
+            {
+                "$id": 49,
+                "$type": 2,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    21.44511,
+                    -2.277191,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    10.25,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0.1305262,
+                    0.9914449
+                }
+            },
+            {
+                "$id": 50,
+                "$type": 2,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    29.21121,
+                    1.09782577,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    13.5,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0.1305262,
+                    0.9914449
+                }
+            },
+            {
+                "$id": 51,
+                "$type": 2,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    11.75,
+                    13,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    10,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 52,
+                "$type": 7,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    6.75,
+                    13,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 53,
+                "$type": 7,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    16.75,
+                    13,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 54,
+                "$type": 6,
+                "active": true,
+                "startPosition": {
+                    "$type": 3,
+                    6.75,
+                    12.75,
+                    -3
+                },
+                "endPosition": {
+                    "$type": 3,
+                    6.75,
+                    9,
+                    -3
+                }
+            },
+            {
+                "$id": 55,
+                "$type": 6,
+                "active": true,
+                "startPosition": {
+                    "$type": 3,
+                    10.25,
+                    12.75,
+                    -3
+                },
+                "endPosition": {
+                    "$type": 3,
+                    10.25,
+                    10.5,
+                    -3
+                }
+            },
+            {
+                "$id": 56,
+                "$type": 6,
+                "active": true,
+                "startPosition": {
+                    "$type": 3,
+                    9,
+                    12.75,
+                    -3
+                },
+                "endPosition": {
+                    "$type": 3,
+                    9,
+                    5.75,
+                    -3
+                }
+            },
+            {
+                "$id": 57,
+                "$type": 6,
+                "active": true,
+                "startPosition": {
+                    "$type": 3,
+                    13,
+                    12.75,
+                    -3
+                },
+                "endPosition": {
+                    "$type": 3,
+                    13,
+                    10,
+                    -3
+                }
+            },
+            {
+                "$id": 58,
+                "$type": 6,
+                "active": true,
+                "startPosition": {
+                    "$type": 3,
+                    11.75,
+                    12.75,
+                    -3
+                },
+                "endPosition": {
+                    "$type": 3,
+                    11.75,
+                    7,
+                    -3
+                }
+            },
+            {
+                "$id": 59,
+                "$type": 6,
+                "active": true,
+                "startPosition": {
+                    "$type": 3,
+                    17.5,
+                    12.75,
+                    -3
+                },
+                "endPosition": {
+                    "$type": 3,
+                    17.5,
+                    8.5,
+                    -3
+                }
+            },
+            {
+                "$id": 60,
+                "$type": 7,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -23,
+                    6.25,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 61,
+                "$type": 7,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -27,
+                    8.5,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 62,
+                "$type": 7,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -31,
+                    5.25,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 63,
+                "$type": 2,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -29,
+                    -1,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 64,
+                "$type": 2,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -31,
+                    -1,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 65,
+                "$type": 5,
+                "active": true,
+                "id": 1,
+                "teamID": 1,
+                "position": {
+                    "$type": 3,
+                    26.5,
+                    -9,
+                    0
+                }
+            },
+            {
+                "$id": 66,
+                "$type": 5,
+                "active": true,
+                "id": 2,
+                "teamID": 2,
+                "position": {
+                    "$type": 3,
+                    -25,
+                    5,
+                    0
+                }
+            },
+            {
+                "$id": 67,
+                "$type": 5,
+                "active": true,
+                "id": 3,
+                "teamID": 3,
+                "position": {
+                    "$type": 3,
+                    10.5,
+                    14.75,
+                    0
+                }
+            },
+            {
+                "$id": 68,
+                "$type": 5,
+                "active": true,
+                "id": 4,
+                "teamID": 4,
+                "position": {
+                    "$type": 3,
+                    -25,
+                    -5.25,
+                    0
+                }
+            },
+            {
+                "$id": 69,
+                "$type": 5,
+                "active": true,
+                "id": 5,
+                "teamID": 5,
+                "position": {
+                    "$type": 3,
+                    -1.5,
+                    -16.75,
+                    0
+                }
+            },
+            {
+                "$id": 70,
+                "$type": 6,
+                "active": true,
+                "startPosition": {
+                    "$type": 3,
+                    -22.25,
+                    17.25,
+                    -3
+                },
+                "endPosition": {
+                    "$type": 3,
+                    -22.25,
+                    13,
+                    -3
+                }
+            },
+            {
+                "$id": 71,
+                "$type": 6,
+                "active": true,
+                "startPosition": {
+                    "$type": 3,
+                    -31.75,
+                    13,
+                    -3
+                },
+                "endPosition": {
+                    "$type": 3,
+                    -31.75,
+                    17.25,
+                    -3
+                }
+            },
+            {
+                "$id": 72,
+                "$type": 6,
+                "active": true,
+                "startPosition": {
+                    "$type": 3,
+                    31.2499981,
+                    -9.25,
+                    -3
+                },
+                "endPosition": {
+                    "$type": 3,
+                    31.5000134,
+                    -9.999998,
+                    -3
+                }
+            },
+            {
+                "$id": 73,
+                "$type": 6,
+                "active": true,
+                "startPosition": {
+                    "$type": 3,
+                    32.5000076,
+                    -8.999996,
+                    -3
+                },
+                "endPosition": {
+                    "$type": 3,
+                    32.75003,
+                    -9.749998,
+                    -3
+                }
+            },
+            {
+                "$id": 74,
+                "$type": 6,
+                "active": true,
+                "startPosition": {
+                    "$type": 3,
+                    32.0000153,
+                    -6.99999428,
+                    -3
+                },
+                "endPosition": {
+                    "$type": 3,
+                    32.25003,
+                    -7.749998,
+                    -3
+                }
+            },
+            {
+                "$id": 75,
+                "$type": 6,
+                "active": true,
+                "startPosition": {
+                    "$type": 3,
+                    30.7500076,
+                    -7.249996,
+                    -3
+                },
+                "endPosition": {
+                    "$type": 3,
+                    31.0000172,
+                    -7.999999,
+                    -3
+                }
+            },
+            {
+                "$id": 76,
+                "$type": 5,
+                "active": true,
+                "id": 6,
+                "teamID": 6,
+                "position": {
+                    "$type": 3,
+                    -26.75,
+                    14.25,
+                    0
+                }
+            },
+            {
+                "$id": 77,
+                "$type": 6,
+                "active": true,
+                "startPosition": {
+                    "$type": 3,
+                    -22.25,
+                    23,
+                    0
+                },
+                "endPosition": {
+                    "$type": 3,
+                    -22.25,
+                    18.75,
+                    -3
+                }
+            },
+            {
+                "$id": 78,
+                "$type": 6,
+                "active": true,
+                "startPosition": {
+                    "$type": 3,
+                    -31.75,
+                    23,
+                    0
+                },
+                "endPosition": {
+                    "$type": 3,
+                    -31.75,
+                    18.75,
+                    -3
+                }
+            },
+            {
+                "$id": 79,
+                "$type": 5,
+                "active": true,
+                "id": 7,
+                "teamID": 7,
+                "position": {
+                    "$type": 3,
+                    18.5,
+                    -0.75,
+                    0
+                }
+            },
+            {
+                "$id": 80,
+                "$type": 5,
+                "active": true,
+                "id": 8,
+                "teamID": 8,
+                "position": {
+                    "$type": 3,
+                    -10,
+                    -0.5,
+                    0
+                }
+            },
+            {
+                "$id": 81,
+                "$type": "8|MapsExt.MapObjects.BoxBackground, MapsExtended",
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -31,
+                    -17,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 82,
+                "$type": 8,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -29,
+                    -17,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 83,
+                "$type": 8,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -27,
+                    -17,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 84,
+                "$type": 8,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -25,
+                    -17,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 85,
+                "$type": 8,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -23,
+                    -17,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 86,
+                "$type": 8,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -25,
+                    -15,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 87,
+                "$type": 8,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -27,
+                    -15,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 88,
+                "$type": 8,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -23,
+                    -15,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 89,
+                "$type": 8,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -29,
+                    -15,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 90,
+                "$type": 8,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -25,
+                    -13,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 91,
+                "$type": 8,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -27,
+                    -13,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 92,
+                "$type": 8,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -29,
+                    -13,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 93,
+                "$type": "9|MapsExt.MapObjects.Box, MapsExtended",
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -27,
+                    -1,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 94,
+                "$type": 9,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -25,
+                    -1,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 95,
+                "$type": 8,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -27,
+                    -7,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 96,
+                "$type": 8,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -27,
+                    -9,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 97,
+                "$type": 8,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -27,
+                    -11,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 98,
+                "$type": 8,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -25,
+                    -3,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 99,
+                "$type": 8,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -25,
+                    -5,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 100,
+                "$type": 8,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -27,
+                    -5,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 101,
+                "$type": 8,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -27,
+                    -3,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 102,
+                "$type": 8,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -29,
+                    -11,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 103,
+                "$type": "10|MapsExt.MapObjects.BoxDestructible, MapsExtended",
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -23,
+                    -3,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 104,
+                "$type": 10,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -23,
+                    -5,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 105,
+                "$type": 9,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -14.9718494,
+                    -4.01169538,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    14.2499971,
+                    0.5,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0.1305262,
+                    0.9914449
+                }
+            },
+            {
+                "$id": 106,
+                "$type": 10,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -9.369164,
+                    -16.227869,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    0.5,
+                    4.249998,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0.1305262,
+                    0.9914449
+                }
+            },
+            {
+                "$id": 107,
+                "$type": 10,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -14.7637978,
+                    -16.3792629,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    0.5,
+                    4.249998,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0.1305262,
+                    0.9914449
+                }
+            },
+            {
+                "$id": 108,
+                "$type": 9,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -29,
+                    2.75,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 109,
+                "$type": 10,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -29,
+                    4.75,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 110,
+                "$type": 10,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -29,
+                    6.75,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 111,
+                "$type": 10,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -25,
+                    2.75,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 112,
+                "$type": 9,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -2.31078887,
+                    -6.83083153,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    0.5,
+                    12.5,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0.1305262,
+                    0.9914449
+                }
+            },
+            {
+                "$id": 113,
+                "$type": 9,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -1.10338163,
+                    -6.50730753,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    0.5,
+                    12.5,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0.1305262,
+                    0.9914449
+                }
+            },
+            {
+                "$id": 114,
+                "$type": 9,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    1.311433,
+                    -5.86026,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    0.5,
+                    12.5,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0.1305262,
+                    0.9914449
+                }
+            },
+            {
+                "$id": 115,
+                "$type": 9,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    0.1040256,
+                    -6.18378353,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    0.5,
+                    12.5,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0.1305262,
+                    0.9914449
+                }
+            },
+            {
+                "$id": 116,
+                "$type": 9,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    4.933655,
+                    -4.88968849,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    0.5,
+                    12.5,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0.1305262,
+                    0.9914449
+                }
+            },
+            {
+                "$id": 117,
+                "$type": 9,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    6.189211,
+                    -4.58083153,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    0.5,
+                    12.5,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0.1305262,
+                    0.9914449
+                }
+            },
+            {
+                "$id": 118,
+                "$type": 9,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    3.68921113,
+                    -5.33083153,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    0.5,
+                    12.5,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0.1305262,
+                    0.9914449
+                }
+            },
+            {
+                "$id": 119,
+                "$type": 9,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    2.51884031,
+                    -5.536736,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    0.5,
+                    12.5,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0.1305262,
+                    0.9914449
+                }
+            },
+            {
+                "$id": 120,
+                "$type": 10,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    23.2828465,
+                    -10.5846176,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0.1305262,
+                    0.9914449
+                }
+            },
+            {
+                "$id": 121,
+                "$type": 10,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    21.3509941,
+                    -11.1022568,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0.1305262,
+                    0.9914449
+                }
+            },
+            {
+                "$id": 122,
+                "$type": 10,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    21.0748367,
+                    -9.10570049,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0.1305262,
+                    0.9914449
+                }
+            },
+            {
+                "$id": 123,
+                "$type": 10,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    20.8067245,
+                    -0.3776919,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0.1305262,
+                    0.9914449
+                }
+            },
+            {
+                "$id": 124,
+                "$type": 10,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    22.7385788,
+                    0.139946312,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0.1305262,
+                    0.9914449
+                }
+            },
+            {
+                "$id": 125,
+                "$type": 10,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    21.7379761,
+                    1.94238818,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0.1305262,
+                    0.9914449
+                }
+            },
+            {
+                "$id": 126,
+                "$type": 10,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    6.75,
+                    8.25,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 127,
+                "$type": 10,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    9,
+                    5,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 128,
+                "$type": 10,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    10.25,
+                    9.75,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 129,
+                "$type": 10,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    11.75,
+                    6.25,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 130,
+                "$type": 10,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    13,
+                    9.25,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 131,
+                "$type": 10,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    17.5,
+                    7.75,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 132,
+                "$type": 10,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    14.8898077,
+                    5.28380775,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0.1305262,
+                    0.9914449
+                }
+            },
+            {
+                "$id": 133,
+                "$type": 10,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    21.1598072,
+                    7.03083658,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0.1305262,
+                    0.9914449
+                }
+            },
+            {
+                "$id": 134,
+                "$type": 10,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    23.0916576,
+                    7.548475,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0.1305262,
+                    0.9914449
+                }
+            },
+            {
+                "$id": 135,
+                "$type": 10,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    21.8580952,
+                    9.221508,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0.1305262,
+                    0.9914449
+                }
+            },
+            {
+                "$id": 136,
+                "$type": 8,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -29,
+                    -3,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 137,
+                "$type": 10,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -31,
+                    -3,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 138,
+                "$type": 9,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -27,
+                    13,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    10,
+                    0.5,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 139,
+                "$type": "11|MapsExt.MapObjects.SawDynamic, MapsExtended",
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    34,
+                    -7.5,
+                    0
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 140,
+                "$type": 10,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    31.7346973,
+                    -8.319951,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0.1305262,
+                    0.9914449
+                }
+            },
+            {
+                "$id": 141,
+                "$type": 10,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    31.2170582,
+                    -6.388099,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0.1305262,
+                    0.9914449
+                }
+            },
+            {
+                "$id": 142,
+                "$type": 9,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -23,
+                    -1,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 143,
+                "$type": 10,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -22.25,
+                    18,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            },
+            {
+                "$id": 144,
+                "$type": 10,
+                "active": true,
+                "position": {
+                    "$type": 3,
+                    -31.75,
+                    18,
+                    -3
+                },
+                "scale": {
+                    "$type": 3,
+                    2,
+                    2,
+                    2
+                },
+                "rotation": {
+                    "$type": 4,
+                    0,
+                    0,
+                    0,
+                    1
+                }
+            }
+        ]
+    }
+}

@@ -1,0 +1,3378 @@
+{
+    "$id": 0,
+    "$type": "0|MapsExt.CustomMap, MapsExtended",
+    "_id": "988c4a42-6501-4799-9a30-593ac62db7a6",
+    "_name": "BM_Drain",
+    "_version": "1.4.2",
+    "_settings": {
+        "$id": 1,
+        "$type": "1|MapsExt.CustomMapSettings, MapsExtended",
+        "_mapSize": {
+            "$type": "2|UnityEngine.Vector2, UnityEngine.CoreModule",
+            1920,
+            1080
+        },
+        "_viewportHeight": 1080
+    },
+    "_mapObjects": {
+        "$id": 2,
+        "$type": "3|MapsExt.MapObjects.MapObjectData[], MapsExtended",
+        "$rlength": 137,
+        "$rcontent": [
+            {
+                "$id": 3,
+                "$type": "4|MapsExt.MapObjects.GroundData, MapsExtended",
+                "_active": true,
+                "_position": {
+                    "$id": 4,
+                    "$type": "5|MapsExt.Properties.PositionProperty, MapsExtended",
+                    "_x": -33.5881157,
+                    "_y": -22.9642525
+                },
+                "_scale": {
+                    "$id": 5,
+                    "$type": "6|MapsExt.Properties.ScaleProperty, MapsExtended",
+                    "_x": 39.5,
+                    "_y": 41.5
+                },
+                "_rotation": {
+                    "$id": 6,
+                    "$type": "7|MapsExt.Properties.RotationProperty, MapsExtended",
+                    "_angle": 345
+                },
+                "_keyframes": {
+                    "$id": 7,
+                    "$type": "8|MapsExt.AnimationKeyframe[], MapsExtended",
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 8,
+                "$type": 4,
+                "_active": true,
+                "_position": {
+                    "$id": 9,
+                    "$type": 5,
+                    "_x": -37.3008,
+                    "_y": 3.2654
+                },
+                "_scale": {
+                    "$id": 10,
+                    "$type": 6,
+                    "_x": 11.75,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 11,
+                    "$type": 7,
+                    "_angle": 345
+                },
+                "_keyframes": {
+                    "$id": 12,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 13,
+                "$type": "9|MapsExt.MapObjects.RopeData, MapsExtended",
+                "_active": true,
+                "_pos1": {
+                    "$type": 2,
+                    -31.7259674,
+                    1.49358606
+                },
+                "_pos2": {
+                    "$type": 2,
+                    -32.0937576,
+                    0.5383034
+                }
+            },
+            {
+                "$id": 14,
+                "$type": "10|MapsExt.MapObjects.GroundCircleData, MapsExtended",
+                "_active": true,
+                "_position": {
+                    "$id": 15,
+                    "$type": 5,
+                    "_x": -31.75,
+                    "_y": 1.75
+                },
+                "_scale": {
+                    "$id": 16,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 17,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 18,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 19,
+                "$type": 9,
+                "_active": true,
+                "_pos1": {
+                    "$type": 2,
+                    -32.8437576,
+                    -1.21169722
+                },
+                "_pos2": {
+                    "$type": 2,
+                    -33.25,
+                    -2.499998
+                }
+            },
+            {
+                "$id": 20,
+                "$type": 4,
+                "_active": true,
+                "_position": {
+                    "$id": 21,
+                    "$type": 5,
+                    "_x": 0.380647182,
+                    "_y": -11.6194324
+                },
+                "_scale": {
+                    "$id": 22,
+                    "$type": 6,
+                    "_x": 20.25,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 23,
+                    "$type": 7,
+                    "_angle": 345
+                },
+                "_keyframes": {
+                    "$id": 24,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 25,
+                "$type": 9,
+                "_active": true,
+                "_pos1": {
+                    "$type": 2,
+                    -1.68529773,
+                    -11.2585182
+                },
+                "_pos2": {
+                    "$type": 2,
+                    -1.75,
+                    -13.75
+                }
+            },
+            {
+                "$id": 26,
+                "$type": 9,
+                "_active": true,
+                "_pos1": {
+                    "$type": 2,
+                    -5.18529749,
+                    -10.2585182
+                },
+                "_pos2": {
+                    "$type": 2,
+                    -5.25,
+                    -12.75
+                }
+            },
+            {
+                "$id": 27,
+                "$type": 9,
+                "_active": true,
+                "_pos1": {
+                    "$type": 2,
+                    -5.25,
+                    -14.25
+                },
+                "_pos2": {
+                    "$type": 2,
+                    -5.25,
+                    -16
+                }
+            },
+            {
+                "$id": 28,
+                "$type": 9,
+                "_active": true,
+                "_pos1": {
+                    "$type": 2,
+                    1.258518,
+                    -12.6852951
+                },
+                "_pos2": {
+                    "$type": 2,
+                    1.5,
+                    -16.5
+                }
+            },
+            {
+                "$id": 29,
+                "$type": 9,
+                "_active": true,
+                "_pos1": {
+                    "$type": 2,
+                    4.75851727,
+                    -13.6852951
+                },
+                "_pos2": {
+                    "$type": 2,
+                    4.75,
+                    -19
+                }
+            },
+            {
+                "$id": 30,
+                "$type": 9,
+                "_active": true,
+                "_pos1": {
+                    "$type": 2,
+                    -1.75,
+                    -15.25
+                },
+                "_pos2": {
+                    "$type": 2,
+                    -1.75,
+                    -17.5
+                }
+            },
+            {
+                "$id": 31,
+                "$type": 9,
+                "_active": true,
+                "_pos1": {
+                    "$type": 2,
+                    -8.435297,
+                    -9.758519
+                },
+                "_pos2": {
+                    "$type": 2,
+                    -8.5,
+                    -14.25
+                }
+            },
+            {
+                "$id": 32,
+                "$type": 4,
+                "_active": true,
+                "_position": {
+                    "$id": 33,
+                    "$type": 5,
+                    "_x": -10.7363529,
+                    "_y": -36.204834
+                },
+                "_scale": {
+                    "$id": 34,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 34
+                },
+                "_rotation": {
+                    "$id": 35,
+                    "$type": 7,
+                    "_angle": 345
+                },
+                "_keyframes": {
+                    "$id": 36,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 37,
+                "$type": 10,
+                "_active": true,
+                "_position": {
+                    "$id": 38,
+                    "$type": 5,
+                    "_x": 10.25,
+                    "_y": -14.25
+                },
+                "_scale": {
+                    "$id": 39,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 40,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 41,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 42,
+                "$type": 4,
+                "_active": true,
+                "_position": {
+                    "$id": 43,
+                    "$type": 5,
+                    "_x": -14.1170845,
+                    "_y": -35.299015
+                },
+                "_scale": {
+                    "$id": 44,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 34
+                },
+                "_rotation": {
+                    "$id": 45,
+                    "$type": 7,
+                    "_angle": 345
+                },
+                "_keyframes": {
+                    "$id": 46,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 47,
+                "$type": 4,
+                "_active": true,
+                "_position": {
+                    "$id": 48,
+                    "$type": 5,
+                    "_x": 14,
+                    "_y": -33.125
+                },
+                "_scale": {
+                    "$id": 49,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 31.75
+                },
+                "_rotation": {
+                    "$id": 50,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 51,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 52,
+                "$type": 4,
+                "_active": true,
+                "_position": {
+                    "$id": 53,
+                    "$type": 5,
+                    "_x": 24.25,
+                    "_y": -2.375
+                },
+                "_scale": {
+                    "$id": 54,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 23.25
+                },
+                "_rotation": {
+                    "$id": 55,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 56,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 57,
+                "$type": 10,
+                "_active": true,
+                "_position": {
+                    "$id": 58,
+                    "$type": 5,
+                    "_x": 24.25,
+                    "_y": 9.25
+                },
+                "_scale": {
+                    "$id": 59,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 60,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 61,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 62,
+                "$type": 9,
+                "_active": true,
+                "_pos1": {
+                    "$type": 2,
+                    25,
+                    8.999999
+                },
+                "_pos2": {
+                    "$type": 2,
+                    26.7708836,
+                    7.51625061
+                }
+            },
+            {
+                "$id": 63,
+                "$type": 9,
+                "_active": true,
+                "_pos1": {
+                    "$type": 2,
+                    36,
+                    3.25
+                },
+                "_pos2": {
+                    "$type": 2,
+                    33.4480133,
+                    3.733752
+                }
+            },
+            {
+                "$id": 64,
+                "$type": 9,
+                "_active": true,
+                "_pos1": {
+                    "$type": 2,
+                    27.4718456,
+                    7.2662487
+                },
+                "_pos2": {
+                    "$type": 2,
+                    27.5,
+                    2
+                }
+            },
+            {
+                "$id": 65,
+                "$type": 9,
+                "_active": true,
+                "_pos1": {
+                    "$type": 2,
+                    31.4718437,
+                    5.01625061
+                },
+                "_pos2": {
+                    "$type": 2,
+                    31.5,
+                    0.5
+                }
+            },
+            {
+                "$id": 66,
+                "$type": 9,
+                "_active": true,
+                "_pos1": {
+                    "$type": 2,
+                    29.7218437,
+                    6.01625061
+                },
+                "_pos2": {
+                    "$type": 2,
+                    29.75,
+                    4.75
+                }
+            },
+            {
+                "$id": 67,
+                "$type": 4,
+                "_active": true,
+                "_position": {
+                    "$id": 68,
+                    "$type": 5,
+                    "_x": 24.25,
+                    "_y": -33.875
+                },
+                "_scale": {
+                    "$id": 69,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 28.25
+                },
+                "_rotation": {
+                    "$id": 70,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 71,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 72,
+                "$type": 4,
+                "_active": true,
+                "_position": {
+                    "$id": 73,
+                    "$type": 5,
+                    "_x": 19,
+                    "_y": -34.625
+                },
+                "_scale": {
+                    "$id": 74,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 32.75
+                },
+                "_rotation": {
+                    "$id": 75,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 76,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 77,
+                "$type": 10,
+                "_active": true,
+                "_position": {
+                    "$id": 78,
+                    "$type": 5,
+                    "_x": 24.25,
+                    "_y": -13.75
+                },
+                "_scale": {
+                    "$id": 79,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 80,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 81,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 82,
+                "$type": 9,
+                "_active": true,
+                "_pos1": {
+                    "$type": 2,
+                    10.500001,
+                    -15
+                },
+                "_pos2": {
+                    "$type": 2,
+                    10.5,
+                    -18.5
+                }
+            },
+            {
+                "$id": 83,
+                "$type": 9,
+                "_active": true,
+                "_pos1": {
+                    "$type": 2,
+                    8.008518,
+                    -14.4352951
+                },
+                "_pos2": {
+                    "$type": 2,
+                    8,
+                    -17.5
+                }
+            },
+            {
+                "$id": 84,
+                "$type": 4,
+                "_active": true,
+                "_position": {
+                    "$id": 85,
+                    "$type": 5,
+                    "_x": 56.9128075,
+                    "_y": -4.42412567
+                },
+                "_scale": {
+                    "$id": 86,
+                    "$type": 6,
+                    "_x": 59.75,
+                    "_y": 32.75
+                },
+                "_rotation": {
+                    "$id": 87,
+                    "$type": 7,
+                    "_angle": 60
+                },
+                "_keyframes": {
+                    "$id": 88,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 89,
+                "$type": 4,
+                "_active": true,
+                "_position": {
+                    "$id": 90,
+                    "$type": 5,
+                    "_x": 42.375,
+                    "_y": -30.75
+                },
+                "_scale": {
+                    "$id": 91,
+                    "$type": 6,
+                    "_x": 27.25,
+                    "_y": 21
+                },
+                "_rotation": {
+                    "$id": 92,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 93,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 94,
+                "$type": 4,
+                "_active": true,
+                "_position": {
+                    "$id": 95,
+                    "$type": 5,
+                    "_x": 13.5,
+                    "_y": 4.5
+                },
+                "_scale": {
+                    "$id": 96,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 7.5
+                },
+                "_rotation": {
+                    "$id": 97,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 98,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 99,
+                "$type": 10,
+                "_active": true,
+                "_position": {
+                    "$id": 100,
+                    "$type": 5,
+                    "_x": 13.5,
+                    "_y": 0.75
+                },
+                "_scale": {
+                    "$id": 101,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 102,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 103,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 104,
+                "$type": 10,
+                "_active": true,
+                "_position": {
+                    "$id": 105,
+                    "$type": 5,
+                    "_x": 13.5,
+                    "_y": 8.25
+                },
+                "_scale": {
+                    "$id": 106,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 107,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 108,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 109,
+                "$type": 9,
+                "_active": true,
+                "_pos1": {
+                    "$type": 2,
+                    15.75,
+                    7.25
+                },
+                "_pos2": {
+                    "$type": 2,
+                    14,
+                    8.25
+                }
+            },
+            {
+                "$id": 110,
+                "$type": 9,
+                "_active": true,
+                "_pos1": {
+                    "$type": 2,
+                    23.75,
+                    8.249999
+                },
+                "_pos2": {
+                    "$type": 2,
+                    22,
+                    7.25
+                }
+            },
+            {
+                "$id": 111,
+                "$type": 4,
+                "_active": true,
+                "_position": {
+                    "$id": 112,
+                    "$type": 5,
+                    "_x": -7.934046,
+                    "_y": 31.243063
+                },
+                "_scale": {
+                    "$id": 113,
+                    "$type": 6,
+                    "_x": 1.75,
+                    "_y": 26.25
+                },
+                "_rotation": {
+                    "$id": 114,
+                    "$type": 7,
+                    "_angle": 345
+                },
+                "_keyframes": {
+                    "$id": 115,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 116,
+                "$type": 4,
+                "_active": true,
+                "_position": {
+                    "$id": 117,
+                    "$type": 5,
+                    "_x": -3.52267075,
+                    "_y": 30.3198738
+                },
+                "_scale": {
+                    "$id": 118,
+                    "$type": 6,
+                    "_x": 1.75,
+                    "_y": 25.25
+                },
+                "_rotation": {
+                    "$id": 119,
+                    "$type": 7,
+                    "_angle": 345
+                },
+                "_keyframes": {
+                    "$id": 120,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 121,
+                "$type": 4,
+                "_active": true,
+                "_position": {
+                    "$id": 122,
+                    "$type": 5,
+                    "_x": -0.155009449,
+                    "_y": 24.8439426
+                },
+                "_scale": {
+                    "$id": 123,
+                    "$type": 6,
+                    "_x": 1.75,
+                    "_y": 34
+                },
+                "_rotation": {
+                    "$id": 124,
+                    "$type": 7,
+                    "_angle": 345
+                },
+                "_keyframes": {
+                    "$id": 125,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 126,
+                "$type": 4,
+                "_active": true,
+                "_position": {
+                    "$id": 127,
+                    "$type": 5,
+                    "_x": 3.50684619,
+                    "_y": 2.4217093
+                },
+                "_scale": {
+                    "$id": 128,
+                    "$type": 6,
+                    "_x": 1.75,
+                    "_y": 21.75
+                },
+                "_rotation": {
+                    "$id": 129,
+                    "$type": 7,
+                    "_angle": 345
+                },
+                "_keyframes": {
+                    "$id": 130,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 131,
+                "$type": 4,
+                "_active": true,
+                "_position": {
+                    "$id": 132,
+                    "$type": 5,
+                    "_x": -1.9314,
+                    "_y": 0.1702
+                },
+                "_scale": {
+                    "$id": 133,
+                    "$type": 6,
+                    "_x": 1.75,
+                    "_y": 14.5
+                },
+                "_rotation": {
+                    "$id": 134,
+                    "$type": 7,
+                    "_angle": 345
+                },
+                "_keyframes": {
+                    "$id": 135,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 136,
+                "$type": 4,
+                "_active": true,
+                "_position": {
+                    "$id": 137,
+                    "$type": 5,
+                    "_x": 5.186154,
+                    "_y": 26.7332039
+                },
+                "_scale": {
+                    "$id": 138,
+                    "$type": 6,
+                    "_x": 1.75,
+                    "_y": 27.5
+                },
+                "_rotation": {
+                    "$id": 139,
+                    "$type": 7,
+                    "_angle": 345
+                },
+                "_keyframes": {
+                    "$id": 140,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 141,
+                "$type": 4,
+                "_active": true,
+                "_position": {
+                    "$id": 142,
+                    "$type": 5,
+                    "_x": 1.31143272,
+                    "_y": 5.860259
+                },
+                "_scale": {
+                    "$id": 143,
+                    "$type": 6,
+                    "_x": 5,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 144,
+                    "$type": 7,
+                    "_angle": 345
+                },
+                "_keyframes": {
+                    "$id": 145,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 146,
+                "$type": 4,
+                "_active": true,
+                "_position": {
+                    "$id": 147,
+                    "$type": 5,
+                    "_x": -7.30489063,
+                    "_y": -1.83977652
+                },
+                "_scale": {
+                    "$id": 148,
+                    "$type": 6,
+                    "_x": 1.75,
+                    "_y": 7.75
+                },
+                "_rotation": {
+                    "$id": 149,
+                    "$type": 7,
+                    "_angle": 345
+                },
+                "_keyframes": {
+                    "$id": 150,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 151,
+                "$type": 4,
+                "_active": true,
+                "_position": {
+                    "$id": 152,
+                    "$type": 5,
+                    "_x": -8.310828,
+                    "_y": 12.4502335
+                },
+                "_scale": {
+                    "$id": 153,
+                    "$type": 6,
+                    "_x": 1.75,
+                    "_y": 4.75
+                },
+                "_rotation": {
+                    "$id": 154,
+                    "$type": 7,
+                    "_angle": 345
+                },
+                "_keyframes": {
+                    "$id": 155,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 156,
+                "$type": 4,
+                "_active": true,
+                "_position": {
+                    "$id": 157,
+                    "$type": 5,
+                    "_x": -16.0221424,
+                    "_y": 1.05788112
+                },
+                "_scale": {
+                    "$id": 158,
+                    "$type": 6,
+                    "_x": 1.75,
+                    "_y": 8.5
+                },
+                "_rotation": {
+                    "$id": 159,
+                    "$type": 7,
+                    "_angle": 345
+                },
+                "_keyframes": {
+                    "$id": 160,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 161,
+                "$type": 4,
+                "_active": true,
+                "_position": {
+                    "$id": 162,
+                    "$type": 5,
+                    "_x": -10.1929893,
+                    "_y": 14.1192408
+                },
+                "_scale": {
+                    "$id": 163,
+                    "$type": 6,
+                    "_x": 3,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 164,
+                    "$type": 7,
+                    "_angle": 345
+                },
+                "_keyframes": {
+                    "$id": 165,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 166,
+                "$type": 4,
+                "_active": true,
+                "_position": {
+                    "$id": 167,
+                    "$type": 5,
+                    "_x": 10.4626179,
+                    "_y": 28.3809872
+                },
+                "_scale": {
+                    "$id": 168,
+                    "$type": 6,
+                    "_x": 1.75,
+                    "_y": 21.5
+                },
+                "_rotation": {
+                    "$id": 169,
+                    "$type": 7,
+                    "_angle": 345
+                },
+                "_keyframes": {
+                    "$id": 170,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 171,
+                "$type": "11|MapsExt.MapObjects.SpawnData, MapsExtended",
+                "_active": true,
+                "_spawnId": 0,
+                "_spawnTeamId": 0,
+                "_position": {
+                    "$type": 2,
+                    0.5,
+                    8.75
+                }
+            },
+            {
+                "$id": 172,
+                "$type": 11,
+                "_active": true,
+                "_spawnId": 1,
+                "_spawnTeamId": 1,
+                "_position": {
+                    "$type": 2,
+                    18.75,
+                    9
+                }
+            },
+            {
+                "$id": 173,
+                "$type": 11,
+                "_active": true,
+                "_spawnId": 2,
+                "_spawnTeamId": 2,
+                "_position": {
+                    "$type": 2,
+                    5,
+                    -10
+                }
+            },
+            {
+                "$id": 174,
+                "$type": 11,
+                "_active": true,
+                "_spawnId": 3,
+                "_spawnTeamId": 3,
+                "_position": {
+                    "$type": 2,
+                    31.5,
+                    7
+                }
+            },
+            {
+                "$id": 175,
+                "$type": 11,
+                "_active": true,
+                "_spawnId": 4,
+                "_spawnTeamId": 4,
+                "_position": {
+                    "$type": 2,
+                    19,
+                    -15.75
+                }
+            },
+            {
+                "$id": 176,
+                "$type": 9,
+                "_active": true,
+                "_pos1": {
+                    "$type": 2,
+                    13.5,
+                    0
+                },
+                "_pos2": {
+                    "$type": 2,
+                    9.75,
+                    -4.5
+                }
+            },
+            {
+                "$id": 177,
+                "$type": 9,
+                "_active": true,
+                "_pos1": {
+                    "$type": 2,
+                    13.5,
+                    0
+                },
+                "_pos2": {
+                    "$type": 2,
+                    16.75,
+                    -4.5
+                }
+            },
+            {
+                "$id": 178,
+                "$type": 9,
+                "_active": true,
+                "_pos1": {
+                    "$type": 2,
+                    12,
+                    -4.5
+                },
+                "_pos2": {
+                    "$type": 2,
+                    12,
+                    -8.5
+                }
+            },
+            {
+                "$id": 179,
+                "$type": 9,
+                "_active": true,
+                "_pos1": {
+                    "$type": 2,
+                    14.25,
+                    -4.5
+                },
+                "_pos2": {
+                    "$type": 2,
+                    14.25,
+                    -11
+                }
+            },
+            {
+                "$id": 180,
+                "$type": 9,
+                "_active": true,
+                "_pos1": {
+                    "$type": 2,
+                    16.25,
+                    -4.5
+                },
+                "_pos2": {
+                    "$type": 2,
+                    16.25,
+                    -6.5
+                }
+            },
+            {
+                "$id": 181,
+                "$type": 9,
+                "_active": true,
+                "_pos1": {
+                    "$type": 2,
+                    20,
+                    7.25
+                },
+                "_pos2": {
+                    "$type": 2,
+                    20,
+                    -1
+                }
+            },
+            {
+                "$id": 182,
+                "$type": 9,
+                "_active": true,
+                "_pos1": {
+                    "$type": 2,
+                    17.75,
+                    7.25
+                },
+                "_pos2": {
+                    "$type": 2,
+                    17.75,
+                    3.25
+                }
+            },
+            {
+                "$id": 183,
+                "$type": 4,
+                "_active": true,
+                "_position": {
+                    "$id": 184,
+                    "$type": 5,
+                    "_x": -16.875,
+                    "_y": 12.75
+                },
+                "_scale": {
+                    "$id": 185,
+                    "$type": 6,
+                    "_x": 7.75,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 186,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 187,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 188,
+                "$type": 10,
+                "_active": true,
+                "_position": {
+                    "$id": 189,
+                    "$type": 5,
+                    "_x": -20.75,
+                    "_y": 12.75
+                },
+                "_scale": {
+                    "$id": 190,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 191,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 192,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 193,
+                "$type": 10,
+                "_active": true,
+                "_position": {
+                    "$id": 194,
+                    "$type": 5,
+                    "_x": -18,
+                    "_y": 8.5
+                },
+                "_scale": {
+                    "$id": 195,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 196,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 197,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 198,
+                "$type": 4,
+                "_active": true,
+                "_position": {
+                    "$id": 199,
+                    "$type": 5,
+                    "_x": -16.25,
+                    "_y": 8.5
+                },
+                "_scale": {
+                    "$id": 200,
+                    "$type": 6,
+                    "_x": 4,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 201,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 202,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 203,
+                "$type": 10,
+                "_active": true,
+                "_position": {
+                    "$id": 204,
+                    "$type": 5,
+                    "_x": -21.5,
+                    "_y": 4
+                },
+                "_scale": {
+                    "$id": 205,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 206,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 207,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 208,
+                "$type": 4,
+                "_active": true,
+                "_position": {
+                    "$id": 209,
+                    "$type": 5,
+                    "_x": -18.375,
+                    "_y": 4
+                },
+                "_scale": {
+                    "$id": 210,
+                    "$type": 6,
+                    "_x": 6.25,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 211,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 212,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 213,
+                "$type": 11,
+                "_active": true,
+                "_spawnId": 5,
+                "_spawnTeamId": 5,
+                "_position": {
+                    "$type": 2,
+                    -15.25,
+                    15
+                }
+            },
+            {
+                "$id": 214,
+                "$type": 11,
+                "_active": true,
+                "_spawnId": 6,
+                "_spawnTeamId": 6,
+                "_position": {
+                    "$type": 2,
+                    -20.5,
+                    -3.25
+                }
+            },
+            {
+                "$id": 215,
+                "$type": 11,
+                "_active": true,
+                "_spawnId": 7,
+                "_spawnTeamId": 7,
+                "_position": {
+                    "$type": 2,
+                    -12.5,
+                    5.5
+                }
+            },
+            {
+                "$id": 216,
+                "$type": 4,
+                "_active": true,
+                "_position": {
+                    "$id": 217,
+                    "$type": 5,
+                    "_x": -13.1047029,
+                    "_y": 3.252575
+                },
+                "_scale": {
+                    "$id": 218,
+                    "$type": 6,
+                    "_x": 3,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 219,
+                    "$type": 7,
+                    "_angle": 345
+                },
+                "_keyframes": {
+                    "$id": 220,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 221,
+                "$type": 4,
+                "_active": true,
+                "_position": {
+                    "$id": 222,
+                    "$type": 5,
+                    "_x": -11.1254864,
+                    "_y": 1.94578874
+                },
+                "_scale": {
+                    "$id": 223,
+                    "$type": 6,
+                    "_x": 1.75,
+                    "_y": 13
+                },
+                "_rotation": {
+                    "$id": 224,
+                    "$type": 7,
+                    "_angle": 345
+                },
+                "_keyframes": {
+                    "$id": 225,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 226,
+                "$type": 4,
+                "_active": true,
+                "_position": {
+                    "$id": 227,
+                    "$type": 5,
+                    "_x": -13.175128,
+                    "_y": 11.6830711
+                },
+                "_scale": {
+                    "$id": 228,
+                    "$type": 6,
+                    "_x": 1.75,
+                    "_y": 9.75
+                },
+                "_rotation": {
+                    "$id": 229,
+                    "$type": 7,
+                    "_angle": 345
+                },
+                "_keyframes": {
+                    "$id": 230,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 231,
+                "$type": "12|MapsExt.MapObjects.BoxDestructibleData, MapsExtended",
+                "_active": true,
+                "_position": {
+                    "$id": 232,
+                    "$type": 5,
+                    "_x": -32.4499,
+                    "_y": -0.3637
+                },
+                "_scale": {
+                    "$id": 233,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 234,
+                    "$type": 7,
+                    "_angle": 345
+                },
+                "_keyframes": {
+                    "$id": 235,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                },
+                "_damageable": true
+            },
+            {
+                "$id": 236,
+                "$type": "13|MapsExt.MapObjects.SawDynamicData, MapsExtended",
+                "_active": true,
+                "_position": {
+                    "$id": 237,
+                    "$type": 5,
+                    "_x": -35.75,
+                    "_y": 0.5
+                },
+                "_scale": {
+                    "$id": 238,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 239,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 240,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 241,
+                "$type": 13,
+                "_active": true,
+                "_position": {
+                    "$id": 242,
+                    "$type": 5,
+                    "_x": -37.75,
+                    "_y": 1
+                },
+                "_scale": {
+                    "$id": 243,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 244,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 245,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 246,
+                "$type": 13,
+                "_active": true,
+                "_position": {
+                    "$id": 247,
+                    "$type": 5,
+                    "_x": -41.75,
+                    "_y": 2
+                },
+                "_scale": {
+                    "$id": 248,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 249,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 250,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 251,
+                "$type": 13,
+                "_active": true,
+                "_position": {
+                    "$id": 252,
+                    "$type": 5,
+                    "_x": -39.75,
+                    "_y": 1.5
+                },
+                "_scale": {
+                    "$id": 253,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 254,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 255,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 256,
+                "$type": 12,
+                "_active": true,
+                "_position": {
+                    "$id": 257,
+                    "$type": 5,
+                    "_x": -8.5,
+                    "_y": -15
+                },
+                "_scale": {
+                    "$id": 258,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 259,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 260,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                },
+                "_damageable": true
+            },
+            {
+                "$id": 261,
+                "$type": 12,
+                "_active": true,
+                "_position": {
+                    "$id": 262,
+                    "$type": 5,
+                    "_x": -5.25,
+                    "_y": -13.5
+                },
+                "_scale": {
+                    "$id": 263,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 264,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 265,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                },
+                "_damageable": true
+            },
+            {
+                "$id": 266,
+                "$type": 12,
+                "_active": true,
+                "_position": {
+                    "$id": 267,
+                    "$type": 5,
+                    "_x": -5.25,
+                    "_y": -16.75
+                },
+                "_scale": {
+                    "$id": 268,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 269,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 270,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                },
+                "_damageable": true
+            },
+            {
+                "$id": 271,
+                "$type": 12,
+                "_active": true,
+                "_position": {
+                    "$id": 272,
+                    "$type": 5,
+                    "_x": -1.75,
+                    "_y": -18.25
+                },
+                "_scale": {
+                    "$id": 273,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 274,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 275,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                },
+                "_damageable": true
+            },
+            {
+                "$id": 276,
+                "$type": 12,
+                "_active": true,
+                "_position": {
+                    "$id": 277,
+                    "$type": 5,
+                    "_x": -1.75,
+                    "_y": -14.5
+                },
+                "_scale": {
+                    "$id": 278,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 279,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 280,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                },
+                "_damageable": true
+            },
+            {
+                "$id": 281,
+                "$type": 12,
+                "_active": true,
+                "_position": {
+                    "$id": 282,
+                    "$type": 5,
+                    "_x": 1.5,
+                    "_y": -17.25
+                },
+                "_scale": {
+                    "$id": 283,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 284,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 285,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                },
+                "_damageable": true
+            },
+            {
+                "$id": 286,
+                "$type": 12,
+                "_active": true,
+                "_position": {
+                    "$id": 287,
+                    "$type": 5,
+                    "_x": 4.75,
+                    "_y": -19.75
+                },
+                "_scale": {
+                    "$id": 288,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 289,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 290,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                },
+                "_damageable": true
+            },
+            {
+                "$id": 291,
+                "$type": "14|MapsExt.MapObjects.BoxData, MapsExtended",
+                "_active": true,
+                "_position": {
+                    "$id": 292,
+                    "$type": 5,
+                    "_x": 30.1392479,
+                    "_y": 5.707531
+                },
+                "_scale": {
+                    "$id": 293,
+                    "$type": 6,
+                    "_x": 8.25,
+                    "_y": 0.5
+                },
+                "_rotation": {
+                    "$id": 294,
+                    "$type": 7,
+                    "_angle": 330
+                },
+                "_keyframes": {
+                    "$id": 295,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 296,
+                "$type": 14,
+                "_active": true,
+                "_position": {
+                    "$id": 297,
+                    "$type": 5,
+                    "_x": 27.5,
+                    "_y": 2
+                },
+                "_scale": {
+                    "$id": 298,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 299,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 300,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 301,
+                "$type": 14,
+                "_active": true,
+                "_position": {
+                    "$id": 302,
+                    "$type": 5,
+                    "_x": 31.5,
+                    "_y": 0.25
+                },
+                "_scale": {
+                    "$id": 303,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 304,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 305,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 306,
+                "$type": 12,
+                "_active": true,
+                "_position": {
+                    "$id": 307,
+                    "$type": 5,
+                    "_x": 29.75,
+                    "_y": 4
+                },
+                "_scale": {
+                    "$id": 308,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 309,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 310,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                },
+                "_damageable": true
+            },
+            {
+                "$id": 311,
+                "$type": 12,
+                "_active": true,
+                "_position": {
+                    "$id": 312,
+                    "$type": 5,
+                    "_x": 10.5,
+                    "_y": -19.25
+                },
+                "_scale": {
+                    "$id": 313,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 314,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 315,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                },
+                "_damageable": true
+            },
+            {
+                "$id": 316,
+                "$type": 12,
+                "_active": true,
+                "_position": {
+                    "$id": 317,
+                    "$type": 5,
+                    "_x": 8,
+                    "_y": -18.25
+                },
+                "_scale": {
+                    "$id": 318,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 319,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 320,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                },
+                "_damageable": true
+            },
+            {
+                "$id": 321,
+                "$type": "15|MapsExt.MapObjects.SawData, MapsExtended",
+                "_active": true,
+                "_position": {
+                    "$id": 322,
+                    "$type": 5,
+                    "_x": 33.375,
+                    "_y": -12.625
+                },
+                "_scale": {
+                    "$id": 323,
+                    "$type": 6,
+                    "_x": 7.25,
+                    "_y": 7.25
+                },
+                "_rotation": {
+                    "$id": 324,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 325,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 326,
+                "$type": 14,
+                "_active": true,
+                "_position": {
+                    "$id": 327,
+                    "$type": 5,
+                    "_x": 18.875,
+                    "_y": 7.25
+                },
+                "_scale": {
+                    "$id": 328,
+                    "$type": 6,
+                    "_x": 6.75,
+                    "_y": 0.5
+                },
+                "_rotation": {
+                    "$id": 329,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 330,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 331,
+                "$type": 15,
+                "_active": true,
+                "_position": {
+                    "$id": 332,
+                    "$type": 5,
+                    "_x": 23.375,
+                    "_y": -12.125
+                },
+                "_scale": {
+                    "$id": 333,
+                    "$type": 6,
+                    "_x": 2.25,
+                    "_y": 2.25
+                },
+                "_rotation": {
+                    "$id": 334,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 335,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 336,
+                "$type": 15,
+                "_active": true,
+                "_position": {
+                    "$id": 337,
+                    "$type": 5,
+                    "_x": 23.375,
+                    "_y": -9.625
+                },
+                "_scale": {
+                    "$id": 338,
+                    "$type": 6,
+                    "_x": 2.25,
+                    "_y": 2.25
+                },
+                "_rotation": {
+                    "$id": 339,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 340,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 341,
+                "$type": 15,
+                "_active": true,
+                "_position": {
+                    "$id": 342,
+                    "$type": 5,
+                    "_x": 23.375,
+                    "_y": -7.125
+                },
+                "_scale": {
+                    "$id": 343,
+                    "$type": 6,
+                    "_x": 2.25,
+                    "_y": 2.25
+                },
+                "_rotation": {
+                    "$id": 344,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 345,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 346,
+                "$type": 15,
+                "_active": true,
+                "_position": {
+                    "$id": 347,
+                    "$type": 5,
+                    "_x": 23.375,
+                    "_y": -4.625
+                },
+                "_scale": {
+                    "$id": 348,
+                    "$type": 6,
+                    "_x": 2.25,
+                    "_y": 2.25
+                },
+                "_rotation": {
+                    "$id": 349,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 350,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 351,
+                "$type": 15,
+                "_active": true,
+                "_position": {
+                    "$id": 352,
+                    "$type": 5,
+                    "_x": 23.375,
+                    "_y": -2.125
+                },
+                "_scale": {
+                    "$id": 353,
+                    "$type": 6,
+                    "_x": 2.25,
+                    "_y": 2.25
+                },
+                "_rotation": {
+                    "$id": 354,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 355,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 356,
+                "$type": 15,
+                "_active": true,
+                "_position": {
+                    "$id": 357,
+                    "$type": 5,
+                    "_x": 23.375,
+                    "_y": 0.375
+                },
+                "_scale": {
+                    "$id": 358,
+                    "$type": 6,
+                    "_x": 2.25,
+                    "_y": 2.25
+                },
+                "_rotation": {
+                    "$id": 359,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 360,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 361,
+                "$type": 15,
+                "_active": true,
+                "_position": {
+                    "$id": 362,
+                    "$type": 5,
+                    "_x": 23.375,
+                    "_y": 2.875
+                },
+                "_scale": {
+                    "$id": 363,
+                    "$type": 6,
+                    "_x": 2.25,
+                    "_y": 2.25
+                },
+                "_rotation": {
+                    "$id": 364,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 365,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 366,
+                "$type": 12,
+                "_active": true,
+                "_position": {
+                    "$id": 367,
+                    "$type": 5,
+                    "_x": 2.5535152,
+                    "_y": 7.597997
+                },
+                "_scale": {
+                    "$id": 368,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 369,
+                    "$type": 7,
+                    "_angle": 345
+                },
+                "_keyframes": {
+                    "$id": 370,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                },
+                "_damageable": true
+            },
+            {
+                "$id": 371,
+                "$type": 12,
+                "_active": true,
+                "_position": {
+                    "$id": 372,
+                    "$type": 5,
+                    "_x": -18.25,
+                    "_y": 14.75
+                },
+                "_scale": {
+                    "$id": 373,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 374,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 375,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                },
+                "_damageable": true
+            },
+            {
+                "$id": 376,
+                "$type": 12,
+                "_active": true,
+                "_position": {
+                    "$id": 377,
+                    "$type": 5,
+                    "_x": 3.312635,
+                    "_y": 9.465143
+                },
+                "_scale": {
+                    "$id": 378,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 379,
+                    "$type": 7,
+                    "_angle": 345
+                },
+                "_keyframes": {
+                    "$id": 380,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                },
+                "_damageable": true
+            },
+            {
+                "$id": 381,
+                "$type": 15,
+                "_active": true,
+                "_position": {
+                    "$id": 382,
+                    "$type": 5,
+                    "_x": 0.2500004,
+                    "_y": -6
+                },
+                "_scale": {
+                    "$id": 383,
+                    "$type": 6,
+                    "_x": 2.5,
+                    "_y": 2.5
+                },
+                "_rotation": {
+                    "$id": 384,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 385,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 386,
+                "$type": 15,
+                "_active": true,
+                "_position": {
+                    "$id": 387,
+                    "$type": 5,
+                    "_x": -2.25,
+                    "_y": -5.25
+                },
+                "_scale": {
+                    "$id": 388,
+                    "$type": 6,
+                    "_x": 2.5,
+                    "_y": 2.5
+                },
+                "_rotation": {
+                    "$id": 389,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 390,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 391,
+                "$type": 15,
+                "_active": true,
+                "_position": {
+                    "$id": 392,
+                    "$type": 5,
+                    "_x": -15.75,
+                    "_y": -1.5
+                },
+                "_scale": {
+                    "$id": 393,
+                    "$type": 6,
+                    "_x": 2.5,
+                    "_y": 2.5
+                },
+                "_rotation": {
+                    "$id": 394,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 395,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 396,
+                "$type": 15,
+                "_active": true,
+                "_position": {
+                    "$id": 397,
+                    "$type": 5,
+                    "_x": -13.25,
+                    "_y": -2.25
+                },
+                "_scale": {
+                    "$id": 398,
+                    "$type": 6,
+                    "_x": 2.5,
+                    "_y": 2.5
+                },
+                "_rotation": {
+                    "$id": 399,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 400,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 401,
+                "$type": 14,
+                "_active": true,
+                "_position": {
+                    "$id": 402,
+                    "$type": 5,
+                    "_x": 13.25,
+                    "_y": -4.5
+                },
+                "_scale": {
+                    "$id": 403,
+                    "$type": 6,
+                    "_x": 7.5,
+                    "_y": 0.5
+                },
+                "_rotation": {
+                    "$id": 404,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 405,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 406,
+                "$type": 12,
+                "_active": true,
+                "_position": {
+                    "$id": 407,
+                    "$type": 5,
+                    "_x": 14.25,
+                    "_y": -11.75
+                },
+                "_scale": {
+                    "$id": 408,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 409,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 410,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                },
+                "_damageable": true
+            },
+            {
+                "$id": 411,
+                "$type": 14,
+                "_active": true,
+                "_position": {
+                    "$id": 412,
+                    "$type": 5,
+                    "_x": 12,
+                    "_y": -8.5
+                },
+                "_scale": {
+                    "$id": 413,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 414,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 415,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 416,
+                "$type": 12,
+                "_active": true,
+                "_position": {
+                    "$id": 417,
+                    "$type": 5,
+                    "_x": 16.25,
+                    "_y": -7.25
+                },
+                "_scale": {
+                    "$id": 418,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 419,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 420,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                },
+                "_damageable": true
+            },
+            {
+                "$id": 421,
+                "$type": 12,
+                "_active": true,
+                "_position": {
+                    "$id": 422,
+                    "$type": 5,
+                    "_x": 17.75,
+                    "_y": 2.5
+                },
+                "_scale": {
+                    "$id": 423,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 424,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 425,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                },
+                "_damageable": true
+            },
+            {
+                "$id": 426,
+                "$type": 14,
+                "_active": true,
+                "_position": {
+                    "$id": 427,
+                    "$type": 5,
+                    "_x": 20,
+                    "_y": -1
+                },
+                "_scale": {
+                    "$id": 428,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 429,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 430,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 431,
+                "$type": 12,
+                "_active": true,
+                "_position": {
+                    "$id": 432,
+                    "$type": 5,
+                    "_x": -14.695693,
+                    "_y": 6.008252
+                },
+                "_scale": {
+                    "$id": 433,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 434,
+                    "$type": 7,
+                    "_angle": 345
+                },
+                "_keyframes": {
+                    "$id": 435,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                },
+                "_damageable": true
+            },
+            {
+                "$id": 436,
+                "$type": 9,
+                "_active": true,
+                "_pos1": {
+                    "$type": 2,
+                    -31.7259674,
+                    1.493586
+                },
+                "_pos2": {
+                    "$type": 2,
+                    -32.0937576,
+                    0.5383034
+                }
+            },
+            {
+                "$id": 437,
+                "$type": 4,
+                "_active": true,
+                "_position": {
+                    "$id": 438,
+                    "$type": 5,
+                    "_x": -37.0586,
+                    "_y": 7.9346
+                },
+                "_scale": {
+                    "$id": 439,
+                    "$type": 6,
+                    "_x": 11.75,
+                    "_y": 2
+                },
+                "_rotation": $iref:11,
+                "_keyframes": {
+                    "$id": 440,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 441,
+                "$type": 12,
+                "_active": true,
+                "_position": {
+                    "$id": 442,
+                    "$type": 5,
+                    "_x": -32.2077,
+                    "_y": 4.3055
+                },
+                "_scale": {
+                    "$id": 443,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": $iref:234,
+                "_keyframes": {
+                    "$id": 444,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                },
+                "_damageable": true
+            },
+            {
+                "$id": 445,
+                "$type": 10,
+                "_active": true,
+                "_position": {
+                    "$id": 446,
+                    "$type": 5,
+                    "_x": -31.75,
+                    "_y": 6.5
+                },
+                "_scale": {
+                    "$id": 447,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": $iref:17,
+                "_keyframes": {
+                    "$id": 448,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 449,
+                "$type": 9,
+                "_active": true,
+                "_pos1": {
+                    "$type": 2,
+                    -31.726,
+                    1.4936
+                },
+                "_pos2": {
+                    "$type": 2,
+                    -32.0937576,
+                    0.5383034
+                }
+            },
+            {
+                "$id": 450,
+                "$type": 4,
+                "_active": true,
+                "_position": {
+                    "$id": 451,
+                    "$type": 5,
+                    "_x": -36.5586,
+                    "_y": 12.4138
+                },
+                "_scale": {
+                    "$id": 452,
+                    "$type": 6,
+                    "_x": 11.75,
+                    "_y": 2
+                },
+                "_rotation": $iref:11,
+                "_keyframes": {
+                    "$id": 453,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 454,
+                "$type": 11,
+                "_active": true,
+                "_spawnId": 8,
+                "_spawnTeamId": 8,
+                "_position": {
+                    "$type": 2,
+                    -32.2578,
+                    13.8984
+                }
+            },
+            {
+                "$id": 455,
+                "$type": 10,
+                "_active": true,
+                "_position": {
+                    "$id": 456,
+                    "$type": 5,
+                    "_x": -31.25,
+                    "_y": 11
+                },
+                "_scale": {
+                    "$id": 457,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": $iref:17,
+                "_keyframes": {
+                    "$id": 458,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 459,
+                "$type": 12,
+                "_active": true,
+                "_position": {
+                    "$id": 460,
+                    "$type": 5,
+                    "_x": -31.8023,
+                    "_y": 8.8264
+                },
+                "_scale": {
+                    "$id": 461,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": $iref:234,
+                "_keyframes": {
+                    "$id": 462,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                },
+                "_damageable": true
+            },
+            {
+                "$id": 463,
+                "$type": 13,
+                "_active": true,
+                "_position": {
+                    "$id": 464,
+                    "$type": 5,
+                    "_x": -35,
+                    "_y": 5
+                },
+                "_scale": {
+                    "$id": 465,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 466,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 467,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 468,
+                "$type": 13,
+                "_active": true,
+                "_position": {
+                    "$id": 469,
+                    "$type": 5,
+                    "_x": -37.25,
+                    "_y": 5.75
+                },
+                "_scale": {
+                    "$id": 470,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": $iref:466,
+                "_keyframes": {
+                    "$id": 471,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 472,
+                "$type": 13,
+                "_active": true,
+                "_position": {
+                    "$id": 473,
+                    "$type": 5,
+                    "_x": -39.5,
+                    "_y": 6.25
+                },
+                "_scale": {
+                    "$id": 474,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": $iref:466,
+                "_keyframes": {
+                    "$id": 475,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 476,
+                "$type": 13,
+                "_active": true,
+                "_position": {
+                    "$id": 477,
+                    "$type": 5,
+                    "_x": -41.75,
+                    "_y": 6.75
+                },
+                "_scale": {
+                    "$id": 478,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": $iref:466,
+                "_keyframes": {
+                    "$id": 479,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 480,
+                "$type": 13,
+                "_active": true,
+                "_position": {
+                    "$id": 481,
+                    "$type": 5,
+                    "_x": -34.25,
+                    "_y": 9.5
+                },
+                "_scale": {
+                    "$id": 482,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": $iref:466,
+                "_keyframes": {
+                    "$id": 483,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 484,
+                "$type": 13,
+                "_active": true,
+                "_position": {
+                    "$id": 485,
+                    "$type": 5,
+                    "_x": -36.5,
+                    "_y": 10
+                },
+                "_scale": {
+                    "$id": 486,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": $iref:466,
+                "_keyframes": {
+                    "$id": 487,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 488,
+                "$type": 13,
+                "_active": true,
+                "_position": {
+                    "$id": 489,
+                    "$type": 5,
+                    "_x": -38.5,
+                    "_y": 10.75
+                },
+                "_scale": {
+                    "$id": 490,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": $iref:466,
+                "_keyframes": {
+                    "$id": 491,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 492,
+                "$type": 13,
+                "_active": true,
+                "_position": {
+                    "$id": 493,
+                    "$type": 5,
+                    "_x": -40.75,
+                    "_y": 11.25
+                },
+                "_scale": {
+                    "$id": 494,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": $iref:466,
+                "_keyframes": {
+                    "$id": 495,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 496,
+                "$type": 9,
+                "_active": true,
+                "_pos1": {
+                    "$type": 2,
+                    -32,
+                    8
+                },
+                "_pos2": {
+                    "$type": 2,
+                    -32.25,
+                    6.75
+                }
+            },
+            {
+                "$id": 497,
+                "$type": 9,
+                "_active": true,
+                "_pos1": {
+                    "$type": 2,
+                    -32.5,
+                    3.5
+                },
+                "_pos2": {
+                    "$type": 2,
+                    -32.75,
+                    2.5
+                }
+            },
+            {
+                "$id": 498,
+                "$type": 9,
+                "_active": true,
+                "_pos1": {
+                    "$type": 2,
+                    -31.25,
+                    10.75
+                },
+                "_pos2": {
+                    "$type": 2,
+                    -31.5,
+                    9.75
+                }
+            },
+            {
+                "$id": 499,
+                "$type": 9,
+                "_active": true,
+                "_pos1": {
+                    "$type": 2,
+                    -31.75,
+                    6.25
+                },
+                "_pos2": {
+                    "$type": 2,
+                    -32,
+                    5.25
+                }
+            },
+            {
+                "$id": 500,
+                "$type": 10,
+                "_active": true,
+                "_position": {
+                    "$id": 501,
+                    "$type": 5,
+                    "_x": 14,
+                    "_y": -17.25
+                },
+                "_scale": {
+                    "$id": 502,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 503,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 504,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 505,
+                "$type": 10,
+                "_active": true,
+                "_position": {
+                    "$id": 506,
+                    "$type": 5,
+                    "_x": 19,
+                    "_y": -18.25
+                },
+                "_scale": {
+                    "$id": 507,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 508,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 509,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            },
+            {
+                "$id": 510,
+                "$type": 10,
+                "_active": true,
+                "_position": {
+                    "$id": 511,
+                    "$type": 5,
+                    "_x": 24.25,
+                    "_y": -19.5
+                },
+                "_scale": {
+                    "$id": 512,
+                    "$type": 6,
+                    "_x": 2,
+                    "_y": 2
+                },
+                "_rotation": {
+                    "$id": 513,
+                    "$type": 7,
+                    "_angle": 0
+                },
+                "_keyframes": {
+                    "$id": 514,
+                    "$type": 8,
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            }
+        ]
+    }
+}
