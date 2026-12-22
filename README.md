@@ -9,6 +9,94 @@ Checkout BudsCards for some cool cards too!
 ###############
 
 There are currently 21 maps included.
+
+## Map layouts
+
+These diagrams show the starting layouts from the map files. Objects can move or break during play. Green rings mark spawn points, red blades mark saws, and orange blocks are destructible.
+
+### 2Fort
+
+![2Fort map layout](https://raw.githubusercontent.com/smalllbuddy/BudsMaps/main/Previews/BM_2Fort.png)
+
+### Brawlhalla
+
+![Brawlhalla map layout](https://raw.githubusercontent.com/smalllbuddy/BudsMaps/main/Previews/BM_Brawlhalla.png)
+
+### Center
+
+![Center map layout](https://raw.githubusercontent.com/smalllbuddy/BudsMaps/main/Previews/BM_Center.png)
+
+### Chandeliers
+
+![Chandeliers map layout](https://raw.githubusercontent.com/smalllbuddy/BudsMaps/main/Previews/BM_Chandeliers.png)
+
+### Chimes
+
+![Chimes map layout](https://raw.githubusercontent.com/smalllbuddy/BudsMaps/main/Previews/BM_Chimes.png)
+
+### Chinatown
+
+![Chinatown map layout](https://raw.githubusercontent.com/smalllbuddy/BudsMaps/main/Previews/BM_Chinatown.png)
+
+### City Tops
+
+![City Tops map layout](https://raw.githubusercontent.com/smalllbuddy/BudsMaps/main/Previews/BM_CityTops.png)
+
+### Crash
+
+![Crash map layout](https://raw.githubusercontent.com/smalllbuddy/BudsMaps/main/Previews/BM_Crash.png)
+
+### Double M
+
+![Double M map layout](https://raw.githubusercontent.com/smalllbuddy/BudsMaps/main/Previews/BM_DoubleM.png)
+
+### Drain
+
+![Drain map layout](https://raw.githubusercontent.com/smalllbuddy/BudsMaps/main/Previews/BM_Drain.png)
+
+### Food Chain
+
+![Food Chain map layout](https://raw.githubusercontent.com/smalllbuddy/BudsMaps/main/Previews/BM_FoodChain.png)
+
+### Hanging Lanterns
+
+![Hanging Lanterns map layout](https://raw.githubusercontent.com/smalllbuddy/BudsMaps/main/Previews/BM_HangingLanterns.png)
+
+### Hierarchy
+
+![Hierarchy map layout](https://raw.githubusercontent.com/smalllbuddy/BudsMaps/main/Previews/BM_Hierarchy.png)
+
+### Ones and Zeroes
+
+![Ones and Zeroes map layout](https://raw.githubusercontent.com/smalllbuddy/BudsMaps/main/Previews/BM_OnesAndZeroes.png)
+
+### Pillars Bullets
+
+![Pillars Bullets map layout](https://raw.githubusercontent.com/smalllbuddy/BudsMaps/main/Previews/BM_PillarsBullets.png)
+
+### Saw Division
+
+![Saw Division map layout](https://raw.githubusercontent.com/smalllbuddy/BudsMaps/main/Previews/BM_SawDivision.png)
+
+### Scaffolding
+
+![Scaffolding map layout](https://raw.githubusercontent.com/smalllbuddy/BudsMaps/main/Previews/BM_Scaffolding.png)
+
+### Slant
+
+![Slant map layout](https://raw.githubusercontent.com/smalllbuddy/BudsMaps/main/Previews/BM_Slant.png)
+
+### Slide
+
+![Slide map layout](https://raw.githubusercontent.com/smalllbuddy/BudsMaps/main/Previews/BM_Slide.png)
+
+### Swiggity Saw
+
+![Swiggity Saw map layout](https://raw.githubusercontent.com/smalllbuddy/BudsMaps/main/Previews/BM_SwiggitySaw.png)
+
+### The Underground
+
+![The Underground map layout](https://raw.githubusercontent.com/smalllbuddy/BudsMaps/main/Previews/BM_TheUnderground.png)
  
 ############### 
  
